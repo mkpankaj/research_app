@@ -50,6 +50,9 @@ export default function Home() {
               setResult(data.result)
               setAgentStatus({ stage: 'done', message: 'Research complete!' })
               setSidebarRefreshKey((k) => k + 1)
+            } else if (data.stage === 'error') {
+              setError(data.message)
+              setAgentStatus({ stage: 'error', message: data.message })
             } else {
               setAgentStatus({ stage: data.stage, message: data.message })
             }

@@ -4,8 +4,8 @@ export const groq = new Groq({
   apiKey: process.env.GROQ_API_KEY,
 })
 
-export const MODEL = 'llama3-70b-8192'
-export const FAST_MODEL = 'llama3-8b-8192'
+export const MODEL = 'llama-3.3-70b-versatile'
+export const FAST_MODEL = 'llama-3.1-8b-instant'
 
 export async function chatCompletion(
   messages: { role: 'system' | 'user' | 'assistant'; content: string }[],
